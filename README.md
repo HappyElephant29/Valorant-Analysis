@@ -1,5 +1,5 @@
 # Valorant-Analysis
-This project is a Python-based esports analytics suite that uses raw professional Valorant match data to do some basic data analysis about team aggression and factors determining winrates. 
+This project is a Python-based esports analytics suite that uses raw professional Valorant match data to do some basic data analysis about team aggression and factors determining winrates using non-linear tree-based machine learning models and linear models. 
 
 <img width="2369" height="1770" alt="image" src="https://github.com/user-attachments/assets/60ab89f2-8b2d-43a6-81d1-98de62d9d67c" />
 
